@@ -1,0 +1,29 @@
+# AutoHotkey compiled files
+*.exe
+
+# Settings and data files
+KeyLayoutFixer.ini
+History.json
+History_*.csv
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+Error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
